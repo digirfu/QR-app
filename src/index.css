@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .icon-box {
+    @apply w-10 h-10 bg-iconbg rounded-lg flex items-center justify-center;
+  }
+
+  .icon {
+    @apply w-[22px];
+  }
+
+  .bottom-icon {
+    @apply w-[22px];
+  }
+}
+
+body {
+  @apply bg-brand min-h-screen overflow-x-hidden;
+}
